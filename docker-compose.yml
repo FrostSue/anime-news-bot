@@ -1,0 +1,12 @@
+version: '3.10.2'
+
+services:
+  news_bot:
+    build: .
+    container_name: anime_news_bot
+    restart: always  # Çökerse veya sunucu kapanırsa otomatik yeniden başla
+    volumes:
+      - ./bot_database.db:/app/bot_database.db  # Veritabanını kaybetmemek için dışarıya bağla
+      - ./my_bot_session.session:/app/my_bot_session.session # Oturumu koru
+    env_file:
+      - .env  # Şifreleri buradan oku

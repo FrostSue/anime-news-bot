@@ -1,0 +1,10 @@
+pyrogram
+tgcrypto
+sqlalchemy
+aiosqlite
+httpx
+beautifulsoup4
+feedparser
+apscheduler
+python-dotenv
+openai
